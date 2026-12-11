@@ -9,7 +9,7 @@
       <Tag tag="1556" value="1"/>
       <Tag tag="2042" value="818612975"/>
     </GameEntity>
-    <Player id="2" playerID="1" accountHi="144115188075855872" accountLo="10000001" name="Player1#1001">
+    <Player id="2" playerID="1" accountHi="144115193835963207" accountLo="50729645" name="molino#11675">
       <Tag tag="50" value="1"/>
       <Tag tag="202" value="2"/>
       <Tag tag="30" value="1"/>
@@ -24,7 +24,7 @@
       <Tag tag="2340" value="1"/>
       <Tag tag="3326" value="3"/>
     </Player>
-    <Player id="3" playerID="2" accountHi="144115188075855872" accountLo="10000002" name="Player2#1002">
+    <Player id="3" playerID="2" accountHi="144115193835963207" accountLo="142608372" name="BottomRight#1721">
       <Tag tag="50" value="2"/>
       <Tag tag="202" value="2"/>
       <Tag tag="30" value="2"/>
